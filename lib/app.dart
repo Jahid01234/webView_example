@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:web_view_example/core/routes/routes.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -10,8 +11,11 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       title: 'WebView Example...',
       debugShowCheckedModeBanner: false,
-
-      //home: ()
+      theme: ThemeData(
+          scaffoldBackgroundColor: Colors.white
+      ),
+      initialRoute: AppRoutes.home,
+      getPages: AppRoutes.routes,
     );
   }
 }
